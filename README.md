@@ -61,6 +61,10 @@ In the MLLM community, we've developed methods for detecting, evaluating, and mi
     - [![Static Badge](https://img.shields.io/badge/2402.14683-red?logo=arxiv)](https://arxiv.org/abs/2402.14683)  [![](https://img.shields.io/badge/VHTest-black?logo=github)](https://github.com/wenhuang2000/VHTest)
 13. **PhD**: A Prompted Visual Hallucination Evaluation Dataset, (Liu et al.)
     - [![Static Badge](https://img.shields.io/badge/2403.11116-red?logo=arxiv)](https://arxiv.org/abs/2403.11116)  [![](https://img.shields.io/badge/IntrinsicHallu-black?logo=github)](https://github.com/jiazhen-code/IntrinsicHallu)
+14. **GameplayQA**: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents, (Wang et al. _ACL 2026_)
+    - [![Static Badge](https://img.shields.io/badge/2603.24329-red?logo=arxiv)](https://arxiv.org/abs/2603.24329)  [![](https://img.shields.io/badge/GameplayQA-black?logo=github)](https://github.com/HATS-ICT/GameplayQA)  [![Static Badge](https://img.shields.io/badge/project-blue)](https://hats-ict.github.io/gameplayqa/)  [![Static Badge](https://img.shields.io/badge/dataset-yellow)](https://huggingface.co/datasets/wangyz1999/GameplayQA)
+    - Video QA Task: multi-agent 3D gameplay, ~2.4K QA pairs, 15 task categories, 3 cognitive levels
+    - proposes a structured **distractor taxonomy** to diagnose when MLLMs hallucinate actions/entities/events not present in POV-synced multi-video input
 
 
 
